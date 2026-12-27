@@ -14,4 +14,8 @@ categories = ["text-processing", "command-line-utilities"]
 name = "slugs"
 path = "src/lib.rs"
 
+[[bin]]
+name = "slug"
+path = "src/main.rs"
+
 [dependencies]
