@@ -1,0 +1,7 @@
+Package {
+    name: "fixture"
+    version: "0.1.0"
+    entry: "fixture.main"
+    caps: [.Stdio]
+    deps: [Dep { name: "slugs", source: .Path { path: "../slugs" }, caps: [] }]
+}
