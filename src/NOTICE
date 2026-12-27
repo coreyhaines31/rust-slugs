@@ -1,0 +1,22 @@
+rust-slugs transliteration data
+===============================
+
+The transliteration tables in translit.rs (Latin, Cyrillic and Greek
+letters to ASCII) were written for this project by hand from the code point
+names in the Unicode code charts. They are not copied from any third-party
+transliteration table, ISO standard, or other library, and they are covered
+by this project's MIT license (see ../LICENSE). They are the same tables as
+slugs/translit.blood in blood-slugs
+(https://github.com/coreyhaines31/blood-slugs), stored as Rust source.
+
+The Latin base letters were cross-checked against Unicode canonical
+decompositions. The Cyrillic spellings follow common Russian-based
+romanization practice, and the Greek spellings follow a simplified form of
+ELOT 743; neither copies the text of a standard.
+
+Case mapping (char::to_lowercase, used for its simple mapping), letter and
+digit classes (char::is_alphanumeric) and whitespace classes
+(char::is_whitespace) used at runtime come from the Rust standard library
+(https://github.com/rust-lang/rust, MIT or Apache-2.0), which reports
+Unicode 16.0.0 for Rust 1.85. No Unicode data files are bundled in this
+repository.
